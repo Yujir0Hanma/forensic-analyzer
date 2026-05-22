@@ -1,0 +1,4 @@
+pandas~=2.2.3
+filetype~=1.2.0
+rich~=13.9.4
+typer~=0.15.1
